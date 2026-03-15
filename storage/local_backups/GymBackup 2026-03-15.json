@@ -1,0 +1,4287 @@
+{
+    "date": "2026-03-15",
+    "generated_at": "2026-03-15T14:06:07+08:00",
+    "tables": {
+        "users": [
+            {
+                "id": 6,
+                "full_name": "staff1",
+                "email": "staff1@gmail.com",
+                "password": "$2y$10$J4Pcz.PZNlpeU0Dnp5vxEumbPR0y8XC4mDL34BbLJhcGkG9u4Upsa",
+                "role": "staff",
+                "status": "active",
+                "created_at": "2026-02-10 22:08:08.85461+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-S-544ED9",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-S-544ED9",
+                "fts": "'staff1':1 'staff1@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 9,
+                "full_name": "test2",
+                "email": "test2@gmail.com",
+                "password": "$2y$10$\/fZO9OEHplSBxdZKFjdsSOe.wTMZRS4qfLkzWX15q7De6yodsechO",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-10 23:07:04.295762+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-F082A6",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-F082A6",
+                "fts": "'test2':1 'test2@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 10,
+                "full_name": "test",
+                "email": "staff3@gmail.",
+                "password": "$2y$10$kG8WCzoFG4HV9m7yuyTjmOXMVc9T4lkhR3eNBvlOUFg9kgKVeOqOK",
+                "role": "staff",
+                "status": "active",
+                "created_at": "2026-02-10 23:13:50.417794+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-S-F447B5",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-S-F447B5",
+                "fts": "'gmail':3 'staff3':2 'test':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 30,
+                "full_name": "member",
+                "email": "member@gmail.com",
+                "password": "$2y$10$6QbFifnhYj1Kz2epFIAfkOuHv1alXn8.8zIKdZCHQWiOt0m6HLzHG",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-28 03:50:42.139368+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-6E9BA1",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'member':1 'member@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 2,
+                "full_name": "sdasd",
+                "email": "adsad@gmail.com",
+                "password": "$2y$10$hcToHuBMCGlc1EBGnrkswuVTqeDiZVVnnXT5N18bbhVXyj4LoPBua",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-10 21:11:33.506405+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-FA315C",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-FA315C",
+                "fts": "'adsad@gmail.com':2 'sdasd':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 25,
+                "full_name": "test",
+                "email": "sfasf@",
+                "password": "$2y$10$k.mWGhRqloL4VhROF82yhuogI1CjTF.fWW\/mla64q.aOJW6kqXb7C",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-27 23:02:33.214578+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-6EEC9E",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'sfasf':2 'test':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 5,
+                "full_name": "test",
+                "email": "test@gmail.com",
+                "password": "$2y$10$\/SeSxS.gqlwEkpKUnWC.uOTogqaDMFKUxZq76uHqUCsKYNhm8yFKK",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-10 22:07:49.641689+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-56FB19",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-56FB19",
+                "fts": "'test':1 'test@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 19,
+                "full_name": "isay",
+                "email": "adm1nogmms@gmail.com",
+                "password": "$2y$10$3.4ZyfpV5tSSVfWCfYmy7e4OnBkvvi2HL4ud.LXTDe7cGmtN1ADRG",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-18 01:41:38.121497+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "4588da961018b230",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "4588da961018b230",
+                "fts": "'adm1nogmms@gmail.com':2 'isay':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 29,
+                "full_name": "lance",
+                "email": "artsgymmemberlance@gmail.com",
+                "password": "$2y$10$vbnVwg\/DCB34simdPBDZC.cyuHyOlL.3jwc6lHup4VADKpVS27YCO",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-01-23 11:38:36+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "1415a0c9634f09de",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "1415a0c9634f09de",
+                "fts": "'artsgymmemberlance@gmail.com':2 'lanc':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 4,
+                "full_name": "dasd",
+                "email": "sd@gmail.com",
+                "password": "$2y$10$ifMZcHd6QLTunjvBbs0U\/eOsNXfn13Q9EcKayDUZxv4GSN\/Uv6Dfu",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-10 22:07:30.346967+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-3718D7",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-3718D7",
+                "fts": "'dasd':1 'sd@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 1,
+                "full_name": "fasf",
+                "email": "sfasf",
+                "password": "$2y$10$ZDQlk7zI.DNyvd.TDflIfOkOfO4UXHSxFY0GG08E8RTCve2Y98iGK",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-10 21:06:30.352286+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-ACA4A2",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-ACA4A2",
+                "fts": "'fasf':1 'sfasf':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 3,
+                "full_name": "sdas",
+                "email": "dasZ@gmail.com",
+                "password": "$2y$10$.dRGSL7lJh.iPgH71HbWJ.49kSRfQYSgAlLOtfphtaL.nTDsTedqO",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-10 21:20:26.018169+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-C5B66E",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-C5B66E",
+                "fts": "'dasz@gmail.com':2 'sdas':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 14,
+                "full_name": "nya",
+                "email": "test3@gmail.com",
+                "password": "$2y$10$I9N33jc3eDp68ijskMlT.Oos\/itp8SBrcAfDIISugaGqbjA00\/N.q",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-11 01:10:33.05822+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-B5DBEC",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-B5DBEC",
+                "fts": "'nya':1 'test3@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 7,
+                "full_name": "test1",
+                "email": "test1@gmail.com",
+                "password": "$2y$10$PwUo7HkiNoo6V.1E\/cj8XOLgHp.9JRxxNddka4PFjnDW4B00s6wGq",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-10 22:36:57.920484+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-58631E",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-58631E",
+                "fts": "'test1':1 'test1@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 26,
+                "full_name": "sdas",
+                "email": "sadsa",
+                "password": "$2y$10$v7dwKKmGKhE\/UqacGvnNAuZ25hZBTSY9cT8xNhfICS.BhkWxa9Q6y",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-27 23:02:41.172471+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-9E71CB",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'sadsa':2 'sdas':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 31,
+                "full_name": "test",
+                "email": "membertest@gmail.com",
+                "password": "$2y$10$.nnNk4ZEvWFe0pvqEqF\/W.lMUp0ikSAtrLzU1Lrt3duacKyBMaFvq",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-28 15:27:04.624414+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-66E1C5",
+                "paid_until": null,
+                "login_attempts": 4,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'membertest@gmail.com':2 'test':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 0,
+                "full_name": "Admin",
+                "email": "lancegarcia841@gmail,com",
+                "password": "Admin123!",
+                "role": "admin",
+                "status": "active",
+                "created_at": "2026-03-01 10:18:00.309857+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": null,
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'admin':1 'com':4 'gmail':3 'lancegarcia841':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 79,
+                "full_name": "mark",
+                "email": "markgarcia10k@gmail.com",
+                "password": "$2y$10$Pgdos5BUQul8g4hzLExhNOImXDhSomF9LjSI6MqeneGQHBnlmeTTS",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-02-08 16:34:39.465135+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "4789ea65041f7cbf",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "4789ea65041f7cbf",
+                "fts": "'mark':1 'markgarcia10k@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 53,
+                "full_name": "raii",
+                "email": "rain@gmail.com",
+                "password": "$2y$10$bLh452XqFa2PDsL9btt3HekQFTfdzABpJ.U0nOVEZkRNvkPYr7Qh6",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-01-31 14:58:23+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-D2D898",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-D2D898",
+                "fts": "'raii':1 'rain@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 40,
+                "full_name": "lance garcia",
+                "email": "lance@gmail.com",
+                "password": "$2y$10$Sg4mUNukbnUhUXPHqIoJbu\/kWuHm85NDGVlgtZVTa0BOZQyuWaNB.",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-01-30 17:53:54+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-1D1732",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-1D1732",
+                "fts": "'garcia':2 'lanc':1 'lance@gmail.com':3",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 49,
+                "full_name": "Tantan",
+                "email": "tristhangeronimo08@gmail.com",
+                "password": "$2y$10$3k5e9QFsZBqog\/XZ6JXs1uoS0EHpziHJHc6qaol3RiVvDwPFpyuuO",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-01 00:31:45.401415+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "c27a52d3d2cc0770",
+                "paid_until": null,
+                "login_attempts": 2,
+                "lockout_until": null,
+                "qr_image": "c27a52d3d2cc0770",
+                "fts": "'tantan':1 'tristhangeronimo08@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 32,
+                "full_name": "lance robin garcia",
+                "email": "lancegarcia@gmail.com",
+                "password": "$2y$10$ZAJ4pGtxb4jnoQ.AuiDUzu89KF8cLbev3bDABeqdRacCCWFCY9qoK",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-28 15:29:52.861279+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-B45AE6",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'garcia':3 'lanc':1 'lancegarcia@gmail.com':4 'robin':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 22,
+                "full_name": "yayayyy",
+                "email": "test5@gmail.com",
+                "password": "$2y$10$Ljoe0fWtzb7sMCeE1Cydc.9kOSI5OPXtBZ5FgUIC6oyqxKln8J5by",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-19 12:51:19.037819+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-67A6A1",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'test5@gmail.com':2 'yayayyy':1",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 50,
+                "full_name": "jeffplong",
+                "email": "jeffreymaquirang99@gmail.com",
+                "password": "$2y$10$Bw4GIcJW4WbCUfXyorSpve\/xPxOMswjfbJD3isDmtmifeK9wQQdby",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-01 09:21:40.386823+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "6aaf6e92fa8b4eb6",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "6aaf6e92fa8b4eb6",
+                "fts": "'jeffplong':1 'jeffreymaquirang99@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 11,
+                "full_name": "lance",
+                "email": "lance5555555@gmail.com",
+                "password": "$2y$10$xjpZnTdOK0FUJTL5gRmN1eQYxkDP4INhqxnx9lQKgpzWjM1Tv0L2a",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-03-02 11:55:43.82915+08",
+                "is_verified": true,
+                "verification_token": null,
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-30A30F",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'lanc':1 'lance5555555@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 8,
+                "full_name": "nya",
+                "email": "nyahhhh290@gmail.com",
+                "password": "$2y$10$4Drm06ntFiNLonBcG6bk5eMwkFe3Pzap35f6n8rMQ03UxGcXf2TDy",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-02-10 23:00:36.589225+08",
+                "is_verified": true,
+                "verification_token": "{\"type\":\"email_change\",\"approval_token\":\"169c5fc6ffe7515736fbbe5feaede474\",\"new_email\":\"ectsproj262@gmail.com\"}",
+                "reset_token": "d2fcf2610f73aacfa2c74e19b219248f",
+                "reset_expires": "2026-03-02 05:32:41.347184+08",
+                "monthly_paid_until": null,
+                "qr_code": "AG-M-8AA3B5",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "AG-M-8AA3B5",
+                "fts": "'nya':1 'nyahhhh290@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": "178",
+                "weight": "78",
+                "activity_level": "very_active"
+            },
+            {
+                "id": 28,
+                "full_name": "Lance",
+                "email": "lancegarcia841@gmail.com",
+                "password": "$2y$10$UKYctcFwX7U74XMT.fR3eey2MUXnOVu.8FBNbK8qKDyZiIprKn3Gu",
+                "role": "admin",
+                "status": "active",
+                "created_at": "2026-01-23 11:36:58+08",
+                "is_verified": true,
+                "verification_token": "{\"type\":\"email_change\",\"approval_token\":\"5dca34b0599400985ab741be09af5ec6\",\"new_email\":\"sfsaf@gagaga.com\"}",
+                "reset_token": "c473239c3cc9a14283a7cba05f48642a",
+                "reset_expires": "2026-03-01 01:05:01.85492+08",
+                "monthly_paid_until": null,
+                "qr_code": null,
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": null,
+                "fts": "'lanc':1 'lancegarcia841@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 82,
+                "full_name": "ssafsafsafsa",
+                "email": "sfsagag33@gmakl.copm",
+                "password": "$2y$10$9g1l39jDS8yp1C7bZ7rKoOgLHKI85zdXw2CQIBdUhd9\/52C6inKqa",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-03-15 12:45:30.274505+08",
+                "is_verified": false,
+                "verification_token": "3fa5b57c0225edcf7a85ea03c3b44e61",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "6f6d9d5443295fc2",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "6f6d9d5443295fc2",
+                "fts": "'sfsagag33@gmakl.copm':2 'ssafsafsafsa':1",
+                "age": 25,
+                "gender": "Male",
+                "height": "190",
+                "weight": "79",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 37,
+                "full_name": "staff11111",
+                "email": "staff@gmail.com",
+                "password": "$2y$10$uUjinCcWhA5UOgUj\/HH3Yumprg.4wf2JBMxpNh64XrVtTCIcFWgQm",
+                "role": "staff",
+                "status": "active",
+                "created_at": "2026-01-24 14:47:52+08",
+                "is_verified": true,
+                "verification_token": "{\"type\":\"email_change\",\"approval_token\":\"3bea4ef1056d9ab2052935e423de1dff\",\"new_email\":\"aadZf@gsdgddsg.gfhhg\"}",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "bc7628ffa9e049e0",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "bc7628ffa9e049e0",
+                "fts": "'staff11111':1 'staff@gmail.com':2",
+                "age": null,
+                "gender": null,
+                "height": null,
+                "weight": null,
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 13,
+                "full_name": "lance",
+                "email": "garcia841@gmail.com",
+                "password": "$2y$10$qYhD24wqsZRMb7cMHxYh.Oy6139e1TFqFT3\/9VtIB7Q\/DeAHLpVR6",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-14 20:38:02.600793+08",
+                "is_verified": false,
+                "verification_token": "a0c945403f9e1a32d1c7b6f9fabf7c76",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "0ae210443b108d8a",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "0ae210443b108d8a",
+                "fts": "'garcia841@gmail.com':2 'lanc':1",
+                "age": 20,
+                "gender": "Male",
+                "height": "122",
+                "weight": "",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 15,
+                "full_name": "lances",
+                "email": "ss2garcia841@gmail.com",
+                "password": "$2y$10$Bsd47O39hcsmBAiVx.8WWOUM6.j.vE28ffka9pdfcW5yD8Y5adLFy",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-14 21:00:27.665698+08",
+                "is_verified": false,
+                "verification_token": "3047400341797fe904cc9b838566beed",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "75c7478ec8485b3d",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "75c7478ec8485b3d",
+                "fts": "'lanc':1 'ss2garcia841@gmail.com':2",
+                "age": 20,
+                "gender": "Male",
+                "height": "187",
+                "weight": "",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 81,
+                "full_name": "SDSA",
+                "email": "SDAS@SADA.SSS",
+                "password": "$2y$10$ORmcsKnJO9DYpP7yFPbFwuLTXVf\/N4.JoZezSteL7gOYBlJeEyLM.",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-03-15 12:25:14.163959+08",
+                "is_verified": false,
+                "verification_token": "06f8244407c1d8516853109e750e542e",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "6a4d029949387a64",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "6a4d029949387a64",
+                "fts": "'sdas@sada.sss':2 'sdsa':1",
+                "age": 20,
+                "gender": "Male",
+                "height": "190",
+                "weight": "80",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 16,
+                "full_name": "lancessds",
+                "email": "ss2gasdasdrcia841@gmail.com",
+                "password": "$2y$10$L5pkV3VhORw8uJPS1YLC3OtE\/OKteiqdw0evttkpBx\/chMbIHsJrm",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-14 21:05:28.071897+08",
+                "is_verified": false,
+                "verification_token": "48c15e01fa2cf945fda8e1e3e35b2c86",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "3b6e552788202be3",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "3b6e552788202be3",
+                "fts": "'lancessd':1 'ss2gasdasdrcia841@gmail.com':2",
+                "age": 20,
+                "gender": "Male",
+                "height": "187",
+                "weight": "63",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 17,
+                "full_name": "sdsadsa",
+                "email": "dsaasd@fasf.jkf",
+                "password": "$2y$10$VLqltMUPnyTr\/ZgFP7Go6OEvm.E6z94TCnsYX2QKy9LljBLiZmoYW",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-14 21:06:18.377738+08",
+                "is_verified": false,
+                "verification_token": "4fb94c897bd5ce05e7e76d174464c706",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "d4e37191c54cbab1",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "d4e37191c54cbab1",
+                "fts": "'dsaasd@fasf.jkf':2 'sdsadsa':1",
+                "age": 20,
+                "gender": "Male",
+                "height": "21312",
+                "weight": "123",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 18,
+                "full_name": "sdsadsaasd",
+                "email": "dsa2asd@fasf.jkf",
+                "password": "$2y$10$v.BFO.ce6OfQnx6bivxDyOvIF3bxLU49Glq83bsZsWpu5VBJXJDZ.",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-14 21:24:03.669828+08",
+                "is_verified": false,
+                "verification_token": "064de3e70e939f3bc852f4b9eeb86a98",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "648a7fdb6dfb71ba",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "648a7fdb6dfb71ba",
+                "fts": "'dsa2asd@fasf.jkf':2 'sdsadsaasd':1",
+                "age": 20,
+                "gender": "Male",
+                "height": "21312",
+                "weight": "123",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 20,
+                "full_name": "isaysd1111",
+                "email": "ssd111a@gas.kkkj",
+                "password": "$2y$10$Lsmld0PvcvV30MCTeCGKoOPMSTMdBZppO\/M5RzgEu2OYz59SmSXWW",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-14 21:24:56.061601+08",
+                "is_verified": false,
+                "verification_token": "6af9345dd2cf914e64d7e8a6f78a55be",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "62077f47cf68902d",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "62077f47cf68902d",
+                "fts": "'isaysd1111':1 'ssd111a@gas.kkkj':2",
+                "age": 2321,
+                "gender": "Male",
+                "height": "123123",
+                "weight": "14312412",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 21,
+                "full_name": "fasfasf",
+                "email": "assss@gmail.com",
+                "password": "$2y$10$Dt3CtTxMqBEspVrC1Im8V.rcYEvwaxAmAI1iqlAleI7lv9d2hB2c2",
+                "role": "member",
+                "status": "active",
+                "created_at": "2026-03-14 21:28:55.116151+08",
+                "is_verified": false,
+                "verification_token": "83bfa065af93b23e1ffba9b17b5d27f8",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "aa5d2dc4befbdd0a",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "aa5d2dc4befbdd0a",
+                "fts": "'assss@gmail.com':2 'fasfasf':1",
+                "age": 19,
+                "gender": "Male",
+                "height": "178",
+                "weight": "80",
+                "activity_level": "sedentary"
+            },
+            {
+                "id": 80,
+                "full_name": "SSSS",
+                "email": "SSSS@SSS.COM",
+                "password": "$2y$10$6jSyXOUKjJZLyqQ6fUWxC.ecCSHxbpVpS5fCsRiEZA738TPIOAyoK",
+                "role": "member",
+                "status": "inactive",
+                "created_at": "2026-03-15 12:22:07.363766+08",
+                "is_verified": false,
+                "verification_token": "65d79f3404e7cf28c63ee44f927aa4a6",
+                "reset_token": null,
+                "reset_expires": null,
+                "monthly_paid_until": null,
+                "qr_code": "c41fe503a1bb1809",
+                "paid_until": null,
+                "login_attempts": 0,
+                "lockout_until": null,
+                "qr_image": "c41fe503a1bb1809",
+                "fts": "'ssss':1 'ssss@sss.com':2",
+                "age": 19,
+                "gender": "Male",
+                "height": "189",
+                "weight": "79",
+                "activity_level": "sedentary"
+            }
+        ],
+        "sales": [
+            {
+                "id": 3,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-10 20:59:16.048287+08",
+                "expires_at": null
+            },
+            {
+                "id": 5,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-10 23:08:14.605119+08",
+                "expires_at": null
+            },
+            {
+                "id": 6,
+                "user_id": 79,
+                "amount": "500.00",
+                "sale_date": "2026-02-10 23:10:28.963321+08",
+                "expires_at": "2026-03-11 00:10:27+08"
+            },
+            {
+                "id": 7,
+                "user_id": 9,
+                "amount": "500.00",
+                "sale_date": "2026-02-10 23:36:25.750331+08",
+                "expires_at": "2026-03-11 00:36:24+08"
+            },
+            {
+                "id": 8,
+                "user_id": 53,
+                "amount": "400.00",
+                "sale_date": "2026-02-10 23:40:23.325919+08",
+                "expires_at": "2026-03-11 00:40:22+08"
+            },
+            {
+                "id": 9,
+                "user_id": 8,
+                "amount": "500.00",
+                "sale_date": "2026-02-11 09:21:57.404481+08",
+                "expires_at": "2026-03-11 10:21:56+08"
+            },
+            {
+                "id": 10,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-11 09:24:04.593415+08",
+                "expires_at": null
+            },
+            {
+                "id": 12,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-18 04:55:51.605664+08",
+                "expires_at": null
+            },
+            {
+                "id": 14,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-19 12:53:57.707282+08",
+                "expires_at": null
+            },
+            {
+                "id": 15,
+                "user_id": 22,
+                "amount": "400.00",
+                "sale_date": "2026-02-19 13:01:52.618389+08",
+                "expires_at": "2026-03-19 14:01:52+08"
+            },
+            {
+                "id": 16,
+                "user_id": null,
+                "amount": "50.00",
+                "sale_date": "2026-02-24 19:30:11.136391+08",
+                "expires_at": null
+            },
+            {
+                "id": 18,
+                "user_id": null,
+                "amount": "60.00",
+                "sale_date": "2026-02-24 19:42:38.741097+08",
+                "expires_at": null
+            },
+            {
+                "id": 20,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-27 23:25:36.127551+08",
+                "expires_at": null
+            },
+            {
+                "id": 21,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-27 23:41:27.835703+08",
+                "expires_at": null
+            },
+            {
+                "id": 22,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-27 23:42:44.646477+08",
+                "expires_at": null
+            },
+            {
+                "id": 23,
+                "user_id": 40,
+                "amount": "500.00",
+                "sale_date": "2026-02-27 23:44:20.232988+08",
+                "expires_at": "2026-03-28 00:44:19+08"
+            },
+            {
+                "id": 24,
+                "user_id": 29,
+                "amount": "400.00",
+                "sale_date": "2026-02-27 23:44:52.700858+08",
+                "expires_at": "2026-03-28 00:44:52+08"
+            },
+            {
+                "id": 25,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-27 23:46:55.758905+08",
+                "expires_at": null
+            },
+            {
+                "id": 26,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-27 23:53:09.204735+08",
+                "expires_at": null
+            },
+            {
+                "id": 27,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-28 01:13:57.18383+08",
+                "expires_at": null
+            },
+            {
+                "id": 28,
+                "user_id": 26,
+                "amount": "500.00",
+                "sale_date": "2026-02-28 01:14:07.247399+08",
+                "expires_at": "2026-03-28 01:14:06+08"
+            },
+            {
+                "id": 29,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-28 01:15:17.437138+08",
+                "expires_at": null
+            },
+            {
+                "id": 30,
+                "user_id": 25,
+                "amount": "500.00",
+                "sale_date": "2026-02-28 01:15:31.75839+08",
+                "expires_at": "2026-03-28 01:15:31+08"
+            },
+            {
+                "id": 31,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-28 03:32:59.121361+08",
+                "expires_at": null
+            },
+            {
+                "id": 32,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-02-28 03:42:04.693958+08",
+                "expires_at": null
+            },
+            {
+                "id": 33,
+                "user_id": 30,
+                "amount": "500.00",
+                "sale_date": "2026-02-28 03:52:06.104624+08",
+                "expires_at": "2026-03-28 03:52:05+08"
+            },
+            {
+                "id": 34,
+                "user_id": 31,
+                "amount": "400.00",
+                "sale_date": "2026-02-28 15:28:31.517166+08",
+                "expires_at": "2026-03-28 15:28:32+08"
+            },
+            {
+                "id": 35,
+                "user_id": 32,
+                "amount": "400.00",
+                "sale_date": "2026-02-28 15:30:08.178797+08",
+                "expires_at": "2026-03-28 15:30:08+08"
+            },
+            {
+                "id": 37,
+                "user_id": 49,
+                "amount": "400.00",
+                "sale_date": "2026-03-01 00:37:18.701155+08",
+                "expires_at": "2026-04-01 00:37:18+08"
+            },
+            {
+                "id": 38,
+                "user_id": 50,
+                "amount": "500.00",
+                "sale_date": "2026-03-01 09:27:25.366662+08",
+                "expires_at": "2026-04-01 09:27:25+08"
+            },
+            {
+                "id": 39,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 09:28:47.28249+08",
+                "expires_at": null
+            },
+            {
+                "id": 11,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 11:46:57.921838+08",
+                "expires_at": null
+            },
+            {
+                "id": 13,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 11:49:43.724477+08",
+                "expires_at": null
+            },
+            {
+                "id": 19,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 11:52:49.102267+08",
+                "expires_at": null
+            },
+            {
+                "id": 40,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 11:56:01.462966+08",
+                "expires_at": null
+            },
+            {
+                "id": 41,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 12:02:51.44865+08",
+                "expires_at": null
+            },
+            {
+                "id": 42,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 12:03:09.679173+08",
+                "expires_at": null
+            },
+            {
+                "id": 43,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 12:05:33.916675+08",
+                "expires_at": null
+            },
+            {
+                "id": 44,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 12:34:35.99038+08",
+                "expires_at": null
+            },
+            {
+                "id": 45,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 15:06:04.204924+08",
+                "expires_at": null
+            },
+            {
+                "id": 46,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 15:13:36.647987+08",
+                "expires_at": null
+            },
+            {
+                "id": 49,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 15:49:36.650563+08",
+                "expires_at": null
+            },
+            {
+                "id": 51,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 16:20:31.923579+08",
+                "expires_at": null
+            },
+            {
+                "id": 52,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-01 16:36:49.691242+08",
+                "expires_at": null
+            },
+            {
+                "id": 54,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-02 08:25:53.239296+08",
+                "expires_at": null
+            },
+            {
+                "id": 56,
+                "user_id": null,
+                "amount": "40.00",
+                "sale_date": "2026-03-02 14:30:54.564008+08",
+                "expires_at": null
+            },
+            {
+                "id": 57,
+                "user_id": 8,
+                "amount": "400.00",
+                "sale_date": "2026-03-15 13:37:52.855353+08",
+                "expires_at": "2026-04-15 13:37:51+08"
+            }
+        ],
+        "attendance": [
+            {
+                "id": 1,
+                "user_id": 29,
+                "date": "2026-02-17",
+                "time_in": "2026-02-18 03:37:57.999125+08",
+                "attendance_date": "2026-02-17",
+                "visitor_name": null
+            },
+            {
+                "id": 2,
+                "user_id": 79,
+                "date": "2026-02-17",
+                "time_in": "2026-02-18 04:20:28.155121+08",
+                "attendance_date": "2026-02-17",
+                "visitor_name": null
+            },
+            {
+                "id": 3,
+                "user_id": 53,
+                "date": "2026-02-17",
+                "time_in": "2026-02-18 04:22:15.11579+08",
+                "attendance_date": "2026-02-17",
+                "visitor_name": null
+            },
+            {
+                "id": 6,
+                "user_id": 40,
+                "date": "2026-02-17",
+                "time_in": "2026-02-18 04:22:35.556717+08",
+                "attendance_date": "2026-02-17",
+                "visitor_name": null
+            },
+            {
+                "id": 9,
+                "user_id": 53,
+                "date": "2026-02-27",
+                "time_in": "2026-02-27 23:09:22.752915+08",
+                "attendance_date": "2026-02-27",
+                "visitor_name": null
+            },
+            {
+                "id": 10,
+                "user_id": 79,
+                "date": "2026-02-27",
+                "time_in": "2026-02-27 23:12:42.915409+08",
+                "attendance_date": "2026-02-27",
+                "visitor_name": null
+            },
+            {
+                "id": 11,
+                "user_id": 8,
+                "date": "2026-02-27",
+                "time_in": "2026-02-27 23:14:27.823178+08",
+                "attendance_date": "2026-02-27",
+                "visitor_name": null
+            },
+            {
+                "id": 12,
+                "user_id": null,
+                "date": "2026-02-27",
+                "time_in": "2026-02-27 23:41:27.835703+08",
+                "attendance_date": "2026-02-27",
+                "visitor_name": "sdsa"
+            },
+            {
+                "id": 13,
+                "user_id": null,
+                "date": "2026-02-27",
+                "time_in": "2026-02-27 23:42:44.646477+08",
+                "attendance_date": "2026-02-27",
+                "visitor_name": "testtttttt"
+            },
+            {
+                "id": 14,
+                "user_id": null,
+                "date": "2026-02-27",
+                "time_in": "2026-02-27 23:46:55.758905+08",
+                "attendance_date": "2026-02-27",
+                "visitor_name": "dsad"
+            },
+            {
+                "id": 15,
+                "user_id": null,
+                "date": "2026-02-27",
+                "time_in": "2026-02-27 23:53:09.204735+08",
+                "attendance_date": "2026-02-27",
+                "visitor_name": "ssss"
+            },
+            {
+                "id": 16,
+                "user_id": 29,
+                "date": "2026-02-28",
+                "time_in": "2026-02-28 00:05:25.442513+08",
+                "attendance_date": "2026-02-28",
+                "visitor_name": null
+            },
+            {
+                "id": 17,
+                "user_id": null,
+                "date": "2026-02-28",
+                "time_in": "2026-02-28 01:13:57.18383+08",
+                "attendance_date": "2026-02-28",
+                "visitor_name": "lance"
+            },
+            {
+                "id": 18,
+                "user_id": null,
+                "date": "2026-02-28",
+                "time_in": "2026-02-28 01:15:17.437138+08",
+                "attendance_date": "2026-02-28",
+                "visitor_name": "lance"
+            },
+            {
+                "id": 20,
+                "user_id": null,
+                "date": "2026-02-28",
+                "time_in": "2026-02-28 03:32:59.121361+08",
+                "attendance_date": "2026-02-28",
+                "visitor_name": "sfunashbufhsba"
+            },
+            {
+                "id": 21,
+                "user_id": null,
+                "date": "2026-02-28",
+                "time_in": "2026-02-28 03:42:04.693958+08",
+                "attendance_date": "2026-02-28",
+                "visitor_name": "fsafsdsdfdsgfdg"
+            },
+            {
+                "id": 22,
+                "user_id": 79,
+                "date": "2026-02-28",
+                "time_in": "2026-02-28 03:42:37.405073+08",
+                "attendance_date": "2026-02-28",
+                "visitor_name": null
+            },
+            {
+                "id": 23,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 09:28:47.28249+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "jeff"
+            },
+            {
+                "id": 24,
+                "user_id": 79,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 10:19:11.071824+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": null
+            },
+            {
+                "id": 4,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 11:46:57.921838+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "sdasd"
+            },
+            {
+                "id": 5,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 11:49:43.724477+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "dsad"
+            },
+            {
+                "id": 7,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 11:52:49.102267+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "sadaswer"
+            },
+            {
+                "id": 8,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 11:56:01.462966+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "dsad"
+            },
+            {
+                "id": 25,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 12:02:51.44865+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "sda"
+            },
+            {
+                "id": 26,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 12:03:09.679173+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "q"
+            },
+            {
+                "id": 27,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 12:05:33.916675+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "w"
+            },
+            {
+                "id": 28,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 12:34:35.99038+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "yan"
+            },
+            {
+                "id": 29,
+                "user_id": 8,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 14:43:53.220703+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": null
+            },
+            {
+                "id": 30,
+                "user_id": 53,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 14:44:53.572068+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": null
+            },
+            {
+                "id": 31,
+                "user_id": 49,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 14:53:13.943963+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": null
+            },
+            {
+                "id": 32,
+                "user_id": 40,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 14:55:46.566195+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": null
+            },
+            {
+                "id": 33,
+                "user_id": 32,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 14:57:23.63602+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": null
+            },
+            {
+                "id": 34,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 15:06:04.204924+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "LANCE"
+            },
+            {
+                "id": 35,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 15:13:36.647987+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "niel"
+            },
+            {
+                "id": 37,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 15:49:36.650563+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "mrk"
+            },
+            {
+                "id": 38,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 16:20:31.923579+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "orly"
+            },
+            {
+                "id": 39,
+                "user_id": null,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 16:36:49.691242+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": "nicole"
+            },
+            {
+                "id": 41,
+                "user_id": 50,
+                "date": "2026-03-01",
+                "time_in": "2026-03-01 23:03:25.582812+08",
+                "attendance_date": "2026-03-01",
+                "visitor_name": null
+            },
+            {
+                "id": 42,
+                "user_id": null,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 08:25:53.239296+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": "Meldrin"
+            },
+            {
+                "id": 43,
+                "user_id": 79,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 09:10:16.137449+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": null
+            },
+            {
+                "id": 44,
+                "user_id": 53,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 09:11:29.756879+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": null
+            },
+            {
+                "id": 47,
+                "user_id": 50,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 09:21:14.611884+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": null
+            },
+            {
+                "id": 48,
+                "user_id": 40,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 09:25:52.114398+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": null
+            },
+            {
+                "id": 49,
+                "user_id": 32,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 09:27:24.115749+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": null
+            },
+            {
+                "id": 50,
+                "user_id": 22,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 09:27:35.620253+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": null
+            },
+            {
+                "id": 51,
+                "user_id": 8,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 12:02:38.11798+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": null
+            },
+            {
+                "id": 52,
+                "user_id": null,
+                "date": "2026-03-02",
+                "time_in": "2026-03-02 14:30:54.564008+08",
+                "attendance_date": "2026-03-02",
+                "visitor_name": "Rainiel"
+            },
+            {
+                "id": 53,
+                "user_id": 6,
+                "date": "2025-12-05",
+                "time_in": "2025-12-05 08:00:00+08",
+                "attendance_date": "2026-03-15",
+                "visitor_name": null
+            }
+        ],
+        "activity_log": [
+            {
+                "id": 1,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 10:28:06.222974+08",
+                "ip_address": null
+            },
+            {
+                "id": 2,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 10:28:16.008268+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 3,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 10:29:01.972817+08",
+                "ip_address": null
+            },
+            {
+                "id": 4,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 10:29:15.73584+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 5,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 10:40:50.434861+08",
+                "ip_address": null
+            },
+            {
+                "id": 6,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 10:40:51.886081+08",
+                "ip_address": null
+            },
+            {
+                "id": 7,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 10:41:15.505848+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 8,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 10:43:13.252605+08",
+                "ip_address": null
+            },
+            {
+                "id": 9,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 10:43:28.678576+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 10,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 11:11:12.066007+08",
+                "ip_address": null
+            },
+            {
+                "id": 11,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:31:08.523347+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 12,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:33:21.754967+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 13,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:33:27.567606+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 14,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 11:34:44.359239+08",
+                "ip_address": null
+            },
+            {
+                "id": 15,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:35:29.46375+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 16,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:37:03.982607+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 17,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 11:40:08.944724+08",
+                "ip_address": null
+            },
+            {
+                "id": 18,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 11:40:59.227788+08",
+                "ip_address": null
+            },
+            {
+                "id": 19,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:42:57.173198+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 20,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:44:16.219323+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 21,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: sdasd (₱40)",
+                "created_at": "2026-03-01 11:46:57.921838+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 22,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 11:49:21.176643+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 23,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: dsad (₱40)",
+                "created_at": "2026-03-01 11:49:43.724477+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 24,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: sadaswer (₱40)",
+                "created_at": "2026-03-01 11:52:49.102267+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 25,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: dsad (₱40)",
+                "created_at": "2026-03-01 11:56:01.462966+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 26,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: sda (₱40)",
+                "created_at": "2026-03-01 12:02:51.44865+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 27,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: q (₱40)",
+                "created_at": "2026-03-01 12:03:09.679173+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 28,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 12:05:13.047085+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 29,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: w (₱40)",
+                "created_at": "2026-03-01 12:05:33.916675+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 30,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 12:32:32.575+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 31,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 12:33:19.434671+08",
+                "ip_address": null
+            },
+            {
+                "id": 32,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 12:33:37.733832+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 33,
+                "user_id": 37,
+                "role": "staff",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: yan (₱40)",
+                "created_at": "2026-03-01 12:34:35.99038+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 34,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 12:35:28.509896+08",
+                "ip_address": null
+            },
+            {
+                "id": 35,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 12:35:50.245983+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 36,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:32:18.956276+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 37,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:34:17.008409+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 38,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:35:31.737922+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 39,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:36:35.088303+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 40,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:37:57.708987+08",
+                "ip_address": "127.0.0.1"
+            },
+            {
+                "id": 41,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:39:10.471848+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 42,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:42:26.44935+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 43,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:44:08.567414+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 44,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 14:44:42.381726+08",
+                "ip_address": null
+            },
+            {
+                "id": 45,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:55:13.312347+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 46,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 14:58:25.718113+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 47,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:00:52.757042+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 48,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: LANCE (₱40)",
+                "created_at": "2026-03-01 15:06:04.204924+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 49,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:11:20.969136+08",
+                "ip_address": null
+            },
+            {
+                "id": 50,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:11:43.363237+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 51,
+                "user_id": 37,
+                "role": "staff",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: niel (₱40)",
+                "created_at": "2026-03-01 15:13:36.647987+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 52,
+                "user_id": 37,
+                "role": "staff",
+                "action": "UPDATE_PROFILE",
+                "member_id": 37,
+                "details": "Changed Name: 'staff1' -> 'staff11111'.",
+                "created_at": "2026-03-01 15:15:40.501117+08",
+                "ip_address": null
+            },
+            {
+                "id": 53,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:15:51.397673+08",
+                "ip_address": null
+            },
+            {
+                "id": 54,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:16:17.070183+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 55,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:20:16.136904+08",
+                "ip_address": null
+            },
+            {
+                "id": 56,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:20:50.672788+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 58,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:24:44.619153+08",
+                "ip_address": null
+            },
+            {
+                "id": 59,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:26:43.691722+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 60,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:32:38.391277+08",
+                "ip_address": null
+            },
+            {
+                "id": 61,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:32:41.03633+08",
+                "ip_address": null
+            },
+            {
+                "id": 62,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:32:44.593585+08",
+                "ip_address": null
+            },
+            {
+                "id": 63,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:34:30.679604+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 64,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:35:16.235357+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 65,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:44:34.986361+08",
+                "ip_address": null
+            },
+            {
+                "id": 66,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:45:18.061546+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 68,
+                "user_id": 37,
+                "role": "staff",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: mrk (₱40)",
+                "created_at": "2026-03-01 15:49:36.650563+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 69,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 15:52:07.390878+08",
+                "ip_address": null
+            },
+            {
+                "id": 70,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 15:53:07.831865+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 71,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 16:03:33.991191+08",
+                "ip_address": null
+            },
+            {
+                "id": 72,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 16:04:05.085604+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 73,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 16:16:12.484662+08",
+                "ip_address": null
+            },
+            {
+                "id": 74,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 16:16:38.764737+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 76,
+                "user_id": 37,
+                "role": "staff",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: orly (₱40)",
+                "created_at": "2026-03-01 16:20:31.923579+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 77,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 16:23:08.461587+08",
+                "ip_address": null
+            },
+            {
+                "id": 78,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 16:23:34.183132+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 79,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 16:33:49.751118+08",
+                "ip_address": null
+            },
+            {
+                "id": 80,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 16:34:18.046743+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 81,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: nicole (₱40)",
+                "created_at": "2026-03-01 16:36:49.691242+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 82,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 16:41:52.262629+08",
+                "ip_address": null
+            },
+            {
+                "id": 83,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 16:42:29.89199+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 84,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-01 16:48:49.37854+08",
+                "ip_address": null
+            },
+            {
+                "id": 85,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 19:07:53.25145+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 86,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 19:49:00.807826+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 87,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 22:06:50.315072+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 88,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 22:16:11.245567+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 89,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 22:27:15.983849+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 90,
+                "user_id": 28,
+                "role": "admin",
+                "action": "PRIVACY_EXPORT",
+                "member_id": null,
+                "details": "Exported member data for user_id=1",
+                "created_at": "2026-03-01 22:29:42.541492+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 91,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-01 23:02:52.94616+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 92,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 00:45:30.576092+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 93,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 01:41:46.952378+08",
+                "ip_address": null
+            },
+            {
+                "id": 94,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 01:41:55.677262+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 95,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 01:59:52.82398+08",
+                "ip_address": null
+            },
+            {
+                "id": 96,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 02:00:12.475252+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 97,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 02:05:22.023773+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 98,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 03:25:43.481483+08",
+                "ip_address": null
+            },
+            {
+                "id": 99,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 03:25:57.951397+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 100,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 03:47:14.978579+08",
+                "ip_address": null
+            },
+            {
+                "id": 101,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 03:50:08.209695+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 102,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 03:54:21.149075+08",
+                "ip_address": null
+            },
+            {
+                "id": 103,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 03:54:32.945966+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 104,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 04:00:10.539044+08",
+                "ip_address": null
+            },
+            {
+                "id": 105,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 04:00:21.474459+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 106,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 04:02:48.670257+08",
+                "ip_address": null
+            },
+            {
+                "id": 107,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 04:33:05.020145+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 108,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 04:43:43.363779+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 109,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 04:43:49.637551+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 110,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 04:44:34.35588+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 111,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 07:39:08.370035+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 113,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 07:43:53.877626+08",
+                "ip_address": null
+            },
+            {
+                "id": 114,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 07:44:09.574984+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 115,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 07:45:34.488327+08",
+                "ip_address": null
+            },
+            {
+                "id": 116,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 07:45:49.587618+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 117,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 07:47:07.894101+08",
+                "ip_address": null
+            },
+            {
+                "id": 118,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 07:55:21.968071+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 119,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:02:18.049178+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 120,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:03:00.609048+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 121,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:03:20.639647+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 122,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 08:13:41.166339+08",
+                "ip_address": null
+            },
+            {
+                "id": 123,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 08:16:48.923701+08",
+                "ip_address": null
+            },
+            {
+                "id": 124,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:17:02.314494+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 125,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:18:00.180506+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 126,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 08:19:18.476456+08",
+                "ip_address": null
+            },
+            {
+                "id": 127,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:21:33.70681+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 128,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:23:03.998661+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 129,
+                "user_id": 28,
+                "role": "admin",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: Meldrin (₱40)",
+                "created_at": "2026-03-02 08:25:53.239296+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 130,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 08:33:48.087794+08",
+                "ip_address": null
+            },
+            {
+                "id": 131,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 08:42:39.567631+08",
+                "ip_address": null
+            },
+            {
+                "id": 132,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:46:33.004672+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 133,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:46:55.69999+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 134,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:47:42.136688+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 135,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:48:12.460898+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 136,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:51:44.255364+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 137,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:52:28.408871+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 138,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:54:09.953473+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 139,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 08:54:46.287218+08",
+                "ip_address": null
+            },
+            {
+                "id": 140,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:55:44.159302+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 141,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:58:12.447927+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 142,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 08:58:34.70358+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 143,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:01:55.562514+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 144,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:04:14.419306+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 145,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:10:38.269832+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 147,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:16:50.771417+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 148,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:25:47.703695+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 149,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 09:25:55.636851+08",
+                "ip_address": null
+            },
+            {
+                "id": 150,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:26:17.77582+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 151,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:29:14.691347+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 152,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:42:50.585282+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 153,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 09:55:04.890442+08",
+                "ip_address": null
+            },
+            {
+                "id": 154,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 09:55:43.562601+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 155,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:24:25.276284+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 156,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:35:57.43571+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 157,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:36:45.377853+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 158,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:37:36.724836+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 159,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:43:28.840676+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 160,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:52:01.274157+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 161,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:54:43.513414+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 162,
+                "user_id": 28,
+                "role": "admin",
+                "action": "CREATE_USER",
+                "member_id": null,
+                "details": "Created new member: lance (lance5555555@gmail.com)",
+                "created_at": "2026-03-02 11:55:44.030584+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 163,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 11:57:16.862926+08",
+                "ip_address": null
+            },
+            {
+                "id": 164,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:57:32.181693+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 165,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 11:58:05.981687+08",
+                "ip_address": null
+            },
+            {
+                "id": 166,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 11:58:18.404332+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 167,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 12:00:50.649329+08",
+                "ip_address": null
+            },
+            {
+                "id": 168,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 12:01:23.27284+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 169,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 12:01:46.341971+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 170,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 12:03:02.713905+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 171,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 12:17:22.785591+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 172,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 13:55:14.950442+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 173,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 13:55:30.82469+08",
+                "ip_address": null
+            },
+            {
+                "id": 174,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 13:58:27.871053+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 175,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 14:18:03.112383+08",
+                "ip_address": null
+            },
+            {
+                "id": 176,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 14:18:19.398732+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 177,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 14:26:06.864218+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 178,
+                "user_id": 37,
+                "role": "staff",
+                "action": "ADD_WALKIN",
+                "member_id": null,
+                "details": "Added walk-in visitor: Rainiel (₱40)",
+                "created_at": "2026-03-02 14:30:54.564008+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 179,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-02 14:36:36.444967+08",
+                "ip_address": null
+            },
+            {
+                "id": 180,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-02 14:36:57.127124+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 146,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Mark Payment",
+                "member_id": null,
+                "details": "Registered ₱500 for 1 month(s). New Expiry: 2026-04-02 09:14:01",
+                "created_at": "2026-03-02 09:14:02.554054+08",
+                "ip_address": null
+            },
+            {
+                "id": 112,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Mark Payment",
+                "member_id": null,
+                "details": "Registered ₱400 for 1 month(s). New Expiry: 2026-04-02 07:40:46",
+                "created_at": "2026-03-02 07:40:47.126148+08",
+                "ip_address": null
+            },
+            {
+                "id": 67,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Mark Payment",
+                "member_id": null,
+                "details": "Registered ₱400 for 1 month(s). New Expiry: 2026-04-01 15:46:49",
+                "created_at": "2026-03-01 15:46:49.639952+08",
+                "ip_address": null
+            },
+            {
+                "id": 75,
+                "user_id": 37,
+                "role": "staff",
+                "action": "Mark Payment",
+                "member_id": null,
+                "details": "Registered ₱500 for 1 month(s). New Expiry: 2026-04-01 16:18:34",
+                "created_at": "2026-03-01 16:18:35.092171+08",
+                "ip_address": null
+            },
+            {
+                "id": 57,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Mark Payment",
+                "member_id": null,
+                "details": "Registered ₱400 for 1 month(s). New Expiry: 2026-04-01 15:21:48",
+                "created_at": "2026-03-01 15:21:49.044266+08",
+                "ip_address": null
+            },
+            {
+                "id": 181,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-15 12:47:51.684811+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 185,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-15 13:35:49.586965+08",
+                "ip_address": null
+            },
+            {
+                "id": 186,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-15 13:36:39.176348+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 187,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Mark Payment",
+                "member_id": 8,
+                "details": "Registered ₱400 for 1 month(s). New Expiry: 2026-04-15 13:37:51",
+                "created_at": "2026-03-15 13:37:53.291523+08",
+                "ip_address": null
+            },
+            {
+                "id": 188,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-15 13:38:17.61314+08",
+                "ip_address": null
+            },
+            {
+                "id": 189,
+                "user_id": 8,
+                "role": "member",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-15 13:38:52.712773+08",
+                "ip_address": "::1"
+            },
+            {
+                "id": 190,
+                "user_id": 8,
+                "role": "member",
+                "action": "Logout",
+                "member_id": null,
+                "details": "User logged out safely",
+                "created_at": "2026-03-15 14:03:54.956392+08",
+                "ip_address": null
+            },
+            {
+                "id": 191,
+                "user_id": 28,
+                "role": "admin",
+                "action": "Login",
+                "member_id": null,
+                "details": "User logged in successfully",
+                "created_at": "2026-03-15 14:04:18.974636+08",
+                "ip_address": "::1"
+            }
+        ],
+        "walk_ins": [
+            {
+                "id": 11,
+                "visitor_name": "sdasd",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 11:46:57.921838+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 11:46:57.921838+08"
+            },
+            {
+                "id": 13,
+                "visitor_name": "dsad",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 11:49:43.724477+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 11:49:43.724477+08"
+            },
+            {
+                "id": 19,
+                "visitor_name": "sadaswer",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 11:52:49.102267+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 11:52:49.102267+08"
+            },
+            {
+                "id": 23,
+                "visitor_name": "dsad",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 11:56:01.462966+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 11:56:01.462966+08"
+            },
+            {
+                "id": 24,
+                "visitor_name": "sda",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 12:02:51.44865+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 12:02:51.44865+08"
+            },
+            {
+                "id": 25,
+                "visitor_name": "q",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 12:03:09.679173+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 12:03:09.679173+08"
+            },
+            {
+                "id": 26,
+                "visitor_name": "w",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 12:05:33.916675+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 12:05:33.916675+08"
+            },
+            {
+                "id": 27,
+                "visitor_name": "yan",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 12:34:35.99038+08",
+                "checked_in_by": 37,
+                "notes": null,
+                "created_at": "2026-03-01 12:34:35.99038+08"
+            },
+            {
+                "id": 28,
+                "visitor_name": "LANCE",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 15:06:04.204924+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 15:06:04.204924+08"
+            },
+            {
+                "id": 29,
+                "visitor_name": "niel",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 15:13:36.647987+08",
+                "checked_in_by": 37,
+                "notes": null,
+                "created_at": "2026-03-01 15:13:36.647987+08"
+            },
+            {
+                "id": 30,
+                "visitor_name": "mrk",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 15:49:36.650563+08",
+                "checked_in_by": 37,
+                "notes": null,
+                "created_at": "2026-03-01 15:49:36.650563+08"
+            },
+            {
+                "id": 31,
+                "visitor_name": "orly",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 16:20:31.923579+08",
+                "checked_in_by": 37,
+                "notes": null,
+                "created_at": "2026-03-01 16:20:31.923579+08"
+            },
+            {
+                "id": 32,
+                "visitor_name": "nicole",
+                "amount": "40.00",
+                "visit_date": "2026-03-01 16:36:49.691242+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-01 16:36:49.691242+08"
+            },
+            {
+                "id": 33,
+                "visitor_name": "Meldrin",
+                "amount": "40.00",
+                "visit_date": "2026-03-02 08:25:53.239296+08",
+                "checked_in_by": 28,
+                "notes": null,
+                "created_at": "2026-03-02 08:25:53.239296+08"
+            },
+            {
+                "id": 34,
+                "visitor_name": "Rainiel",
+                "amount": "40.00",
+                "visit_date": "2026-03-02 14:30:54.564008+08",
+                "checked_in_by": 37,
+                "notes": null,
+                "created_at": "2026-03-02 14:30:54.564008+08"
+            }
+        ],
+        "ip_login_attempts": [
+            {
+                "ip_address": "127.0.0.1",
+                "login_attempts": 0,
+                "lockout_until": null,
+                "created_at": "2026-03-15 13:02:41.181942",
+                "updated_at": "2026-03-15 13:02:41.299178"
+            },
+            {
+                "ip_address": "::1",
+                "login_attempts": 0,
+                "lockout_until": null,
+                "created_at": "2026-03-15 13:02:41.181942",
+                "updated_at": "2026-03-15 14:04:16.627509"
+            }
+        ],
+        "muscle_groups": [
+            {
+                "id": 1,
+                "name": "Chest",
+                "image": "..\/assets\/images\/groups\/chest.png"
+            },
+            {
+                "id": 2,
+                "name": "Back",
+                "image": "..\/assets\/images\/groups\/back.png"
+            },
+            {
+                "id": 3,
+                "name": "Shoulders",
+                "image": "..\/assets\/images\/groups\/shoulders.png"
+            },
+            {
+                "id": 4,
+                "name": "Arms",
+                "image": "..\/assets\/images\/groups\/arms.png"
+            },
+            {
+                "id": 5,
+                "name": "Legs",
+                "image": "..\/assets\/images\/groups\/legs.png"
+            },
+            {
+                "id": 6,
+                "name": "Core",
+                "image": "..\/assets\/images\/groups\/core.png"
+            }
+        ],
+        "muscles": [
+            {
+                "id": 1,
+                "muscle_group_id": 1,
+                "name": "Pectoralis Major",
+                "image": ""
+            },
+            {
+                "id": 2,
+                "muscle_group_id": 1,
+                "name": "Upper Chest (Clavicular Head)",
+                "image": ""
+            },
+            {
+                "id": 3,
+                "muscle_group_id": 2,
+                "name": "Latissimus Dorsi",
+                "image": ""
+            },
+            {
+                "id": 4,
+                "muscle_group_id": 2,
+                "name": "Trapezius",
+                "image": ""
+            },
+            {
+                "id": 5,
+                "muscle_group_id": 2,
+                "name": "Rhomboids",
+                "image": ""
+            },
+            {
+                "id": 6,
+                "muscle_group_id": 2,
+                "name": "Erector Spinae",
+                "image": ""
+            },
+            {
+                "id": 7,
+                "muscle_group_id": 3,
+                "name": "Anterior Deltoid",
+                "image": ""
+            },
+            {
+                "id": 8,
+                "muscle_group_id": 3,
+                "name": "Lateral Deltoid",
+                "image": ""
+            },
+            {
+                "id": 9,
+                "muscle_group_id": 3,
+                "name": "Posterior Deltoid",
+                "image": ""
+            },
+            {
+                "id": 10,
+                "muscle_group_id": 3,
+                "name": "Rotator Cuff",
+                "image": ""
+            },
+            {
+                "id": 11,
+                "muscle_group_id": 4,
+                "name": "Biceps",
+                "image": ""
+            },
+            {
+                "id": 12,
+                "muscle_group_id": 4,
+                "name": "Triceps",
+                "image": ""
+            },
+            {
+                "id": 13,
+                "muscle_group_id": 4,
+                "name": "Forearms",
+                "image": ""
+            },
+            {
+                "id": 14,
+                "muscle_group_id": 5,
+                "name": "Quadriceps",
+                "image": ""
+            },
+            {
+                "id": 15,
+                "muscle_group_id": 5,
+                "name": "Hamstrings",
+                "image": ""
+            },
+            {
+                "id": 16,
+                "muscle_group_id": 5,
+                "name": "Glutes",
+                "image": ""
+            },
+            {
+                "id": 17,
+                "muscle_group_id": 5,
+                "name": "Calves",
+                "image": ""
+            },
+            {
+                "id": 18,
+                "muscle_group_id": 6,
+                "name": "Rectus Abdominis",
+                "image": ""
+            },
+            {
+                "id": 19,
+                "muscle_group_id": 6,
+                "name": "Obliques",
+                "image": ""
+            },
+            {
+                "id": 20,
+                "muscle_group_id": 6,
+                "name": "Transverse Abdominis",
+                "image": ""
+            }
+        ],
+        "exercises": [
+            {
+                "id": 1,
+                "muscle_group_id": 1,
+                "muscle_id": 1,
+                "name": "Bench Press",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=rT7DgCr-3pg",
+                "image_url": "",
+                "description": "Keep shoulder blades retracted, feet planted, and control the bar path.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 2,
+                "muscle_group_id": 1,
+                "muscle_id": 1,
+                "name": "Dumbbell Press",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=VmB1G1K7v94",
+                "image_url": "",
+                "description": "Press up and slightly in, keep wrists stacked and elbows controlled.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 3,
+                "muscle_group_id": 1,
+                "muscle_id": 2,
+                "name": "Incline Dumbbell Press",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=8iPEnn-ltC8",
+                "image_url": "",
+                "description": "Set bench to a moderate incline and keep elbows slightly tucked.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 4,
+                "muscle_group_id": 2,
+                "muscle_id": 3,
+                "name": "Lat Pulldown",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=CAwf7n6Luuc",
+                "image_url": "",
+                "description": "Pull elbows down to your sides, avoid swinging, pause at the bottom.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 5,
+                "muscle_group_id": 2,
+                "muscle_id": 3,
+                "name": "Pull-Up",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=eGo4IYlbE5g",
+                "image_url": "",
+                "description": "Start from a dead hang, drive elbows down, control the descent.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 6,
+                "muscle_group_id": 2,
+                "muscle_id": 4,
+                "name": "Dumbbell Shrugs",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=cJRVVxmytaM",
+                "image_url": "",
+                "description": "Elevate shoulders straight up, pause briefly, avoid rolling.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 7,
+                "muscle_group_id": 5,
+                "muscle_id": 14,
+                "name": "Squat",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=ultWZbUMPL8",
+                "image_url": "",
+                "description": "Brace core, keep knees tracking over toes, control depth.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 8,
+                "muscle_group_id": 5,
+                "muscle_id": 14,
+                "name": "Leg Press",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=IZxyjW7MPJQ",
+                "image_url": "",
+                "description": "Control range, don’t lock knees, keep lower back stable.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 9,
+                "muscle_group_id": 5,
+                "muscle_id": 15,
+                "name": "Romanian Deadlift",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=2SHsk9AzdjA",
+                "image_url": "",
+                "description": "Hinge at hips, keep bar close, feel stretch in hamstrings.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 10,
+                "muscle_group_id": 5,
+                "muscle_id": 16,
+                "name": "Hip Thrust",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=SEdqd1n0cvg",
+                "image_url": "",
+                "description": "Drive through heels, squeeze glutes at top, keep ribs down.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 11,
+                "muscle_group_id": 5,
+                "muscle_id": 17,
+                "name": "Standing Calf Raise",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=-M4-G8p8fmc",
+                "image_url": "",
+                "description": "Full stretch at bottom, pause at top, keep tempo controlled.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 12,
+                "muscle_group_id": 3,
+                "muscle_id": 7,
+                "name": "Overhead Press",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=2yjwXTZQDDI",
+                "image_url": "",
+                "description": "Brace core, press overhead in a straight line, avoid leaning back.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 13,
+                "muscle_group_id": 3,
+                "muscle_id": 8,
+                "name": "Lateral Raises",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=kDqklk1ZESo",
+                "image_url": "",
+                "description": "Raise to shoulder height with control, slight bend in elbows.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 14,
+                "muscle_group_id": 3,
+                "muscle_id": 9,
+                "name": "Rear Delt Fly",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=EA7u4Q_8HQ0",
+                "image_url": "",
+                "description": "Hinge forward, lead with elbows, squeeze rear delts at top.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 15,
+                "muscle_group_id": 4,
+                "muscle_id": 11,
+                "name": "Dumbbell Curl",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=ykJmrZ5v0Oo",
+                "image_url": "",
+                "description": "Elbows fixed, full range, avoid swinging.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 16,
+                "muscle_group_id": 4,
+                "muscle_id": 12,
+                "name": "Triceps Pushdown",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=2-LAMcpzODU",
+                "image_url": "",
+                "description": "Elbows pinned, extend fully, control return.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 17,
+                "muscle_group_id": 4,
+                "muscle_id": 13,
+                "name": "Wrist Curls",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=3VLTzIrnb5g",
+                "image_url": "",
+                "description": "Use a controlled tempo and a full stretch.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 18,
+                "muscle_group_id": 6,
+                "muscle_id": 18,
+                "name": "Crunch",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=Xyd_fa5zoEU",
+                "image_url": "",
+                "description": "Exhale as you crunch, keep lower back controlled.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 19,
+                "muscle_group_id": 6,
+                "muscle_id": 19,
+                "name": "Side Plank",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=K2VljzCC16g",
+                "image_url": "",
+                "description": "Keep body in a straight line, brace and breathe.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            },
+            {
+                "id": 20,
+                "muscle_group_id": 6,
+                "muscle_id": 20,
+                "name": "Dead Bug",
+                "video_url": "https:\/\/www.youtube.com\/watch?v=4XLEnwUr1d8",
+                "image_url": "",
+                "description": "Keep lower back pressed down, move slowly with control.",
+                "created_at": "2026-03-01 10:42:18.64087+08",
+                "activity_level": "beginner"
+            }
+        ],
+        "workout_plans": [
+            {
+                "id": 1,
+                "user_id": 8,
+                "planned_date": "2026-03-01",
+                "notes": null,
+                "created_at": "2026-03-01 15:21:16.648979+08",
+                "status": "done"
+            },
+            {
+                "id": 2,
+                "user_id": 8,
+                "planned_date": "2026-03-02",
+                "notes": null,
+                "created_at": "2026-03-01 15:59:11.755649+08",
+                "status": "pending"
+            },
+            {
+                "id": 3,
+                "user_id": 8,
+                "planned_date": "2026-03-02",
+                "notes": null,
+                "created_at": "2026-03-01 15:59:15.126294+08",
+                "status": "pending"
+            },
+            {
+                "id": 4,
+                "user_id": 8,
+                "planned_date": "2026-03-02",
+                "notes": null,
+                "created_at": "2026-03-01 15:59:18.28751+08",
+                "status": "pending"
+            },
+            {
+                "id": 5,
+                "user_id": 8,
+                "planned_date": "2026-03-02",
+                "notes": null,
+                "created_at": "2026-03-01 15:59:22.051565+08",
+                "status": "pending"
+            },
+            {
+                "id": 6,
+                "user_id": 8,
+                "planned_date": "2026-03-02",
+                "notes": null,
+                "created_at": "2026-03-01 15:59:48.871235+08",
+                "status": "done"
+            },
+            {
+                "id": 8,
+                "user_id": 8,
+                "planned_date": "2026-03-03",
+                "notes": null,
+                "created_at": "2026-03-01 16:25:55.235193+08",
+                "status": "done"
+            },
+            {
+                "id": 7,
+                "user_id": 8,
+                "planned_date": "2026-03-03",
+                "notes": null,
+                "created_at": "2026-03-01 16:25:50.066304+08",
+                "status": "done"
+            },
+            {
+                "id": 9,
+                "user_id": 8,
+                "planned_date": "2026-03-03",
+                "notes": null,
+                "created_at": "2026-03-01 16:26:00.076191+08",
+                "status": "done"
+            },
+            {
+                "id": 10,
+                "user_id": 8,
+                "planned_date": "2026-03-04",
+                "notes": null,
+                "created_at": "2026-03-02 09:46:49.497418+08",
+                "status": "done"
+            },
+            {
+                "id": 11,
+                "user_id": 8,
+                "planned_date": "2026-03-04",
+                "notes": null,
+                "created_at": "2026-03-02 09:46:53.12639+08",
+                "status": "done"
+            }
+        ],
+        "workout_plan_exercises": [
+            {
+                "plan_id": 12,
+                "exercise_id": 3
+            },
+            {
+                "plan_id": 12,
+                "exercise_id": 2
+            },
+            {
+                "plan_id": 12,
+                "exercise_id": 1
+            },
+            {
+                "plan_id": 13,
+                "exercise_id": 3
+            },
+            {
+                "plan_id": 13,
+                "exercise_id": 2
+            },
+            {
+                "plan_id": 13,
+                "exercise_id": 1
+            },
+            {
+                "plan_id": 22,
+                "exercise_id": 2
+            },
+            {
+                "plan_id": 1,
+                "exercise_id": 1
+            },
+            {
+                "plan_id": 1,
+                "exercise_id": 2
+            },
+            {
+                "plan_id": 6,
+                "exercise_id": 17
+            },
+            {
+                "plan_id": 7,
+                "exercise_id": 1
+            },
+            {
+                "plan_id": 8,
+                "exercise_id": 1
+            },
+            {
+                "plan_id": 9,
+                "exercise_id": 1
+            },
+            {
+                "plan_id": 10,
+                "exercise_id": 3
+            },
+            {
+                "plan_id": 11,
+                "exercise_id": 3
+            }
+        ],
+        "settings": [
+            {
+                "id": 1,
+                "setting_key": "daily_walkin_rate",
+                "setting_value": "40",
+                "created_at": "2026-02-24 11:30:03.349628",
+                "updated_at": "2026-03-02 08:13:26.055511"
+            },
+            {
+                "id": 8,
+                "setting_key": "auto_cleanup_last_run",
+                "setting_value": "1773554328",
+                "created_at": "2026-03-15 12:20:42.66438",
+                "updated_at": "2026-03-15 13:58:50.014665"
+            },
+            {
+                "id": 21,
+                "setting_key": "last_auto_cleanup",
+                "setting_value": "2026-03-15 14:06:04.291564+08",
+                "created_at": "2026-03-15 14:06:04.291564",
+                "updated_at": "2026-03-15 14:06:04.291564"
+            }
+        ],
+        "data_archive": [
+            {
+                "id": 1,
+                "source_table": "activity_log",
+                "original_pk": "183",
+                "payload": "{\"id\": 183, \"role\": \"system\", \"action\": \"archive_test\", \"details\": \"ARCHIVE_TEST_1773552125\", \"user_id\": 1, \"member_id\": null, \"created_at\": \"2025-08-27T13:22:07.354764+08:00\", \"ip_address\": \"127.0.0.1\"}",
+                "event_at": "2025-08-27 13:22:07.354764",
+                "archived_at": "2026-03-15 13:22:37.686976"
+            },
+            {
+                "id": 2,
+                "source_table": "activity_log",
+                "original_pk": "184",
+                "payload": "{\"id\": 184, \"role\": \"system\", \"action\": \"archive_test\", \"details\": \"ARCHIVE_TEST_1773552153\", \"user_id\": 1, \"member_id\": null, \"created_at\": \"2025-08-27T13:22:34.835444+08:00\", \"ip_address\": \"127.0.0.1\"}",
+                "event_at": "2025-08-27 13:22:34.835444",
+                "archived_at": "2026-03-15 13:22:37.686976"
+            },
+            {
+                "id": 3,
+                "source_table": "attendance",
+                "original_pk": "54",
+                "payload": "{\"id\": 54, \"date\": \"2025-12-05\", \"time_in\": \"2025-12-05T08:00:00+08:00\", \"user_id\": 6, \"visitor_name\": null, \"attendance_date\": \"2025-12-05\"}",
+                "event_at": "2025-12-05 00:00:00",
+                "archived_at": "2026-03-15 13:30:15.94532"
+            }
+        ]
+    }
+}
